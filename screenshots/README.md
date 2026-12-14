@@ -1,0 +1,1 @@
+For a before/after comparison, use the same seed, camera position and zoom, without diagnostic textures. Crop out account names and personal details. Only include screenshots you are authorized to publish.
